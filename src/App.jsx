@@ -46,7 +46,7 @@ export default function App() {
         <div className="who"><span>{user.name}</span><button className="link" onClick={() => logout()}>Đăng xuất</button></div>
       </header>
       <div className={"strip" + (lost ? " lost" : "")} role="status">
-        <span>{lost ? "Mất kết nối máy chủ, đang thử lại. Số trên màn hình có thể đã cũ." : live ? <>Cập nhật lúc <b>{fmt.sec(live.ts)}</b> ngày {fmt.full(live.ts)}</> : "Đang tải số liệu"}</span>
+        <span>{lost ? "Không cập nhật được số liệu, đang thử lại. Số trên màn hình có thể đã cũ." : live ? <>Cập nhật lúc <b>{fmt.sec(live.ts)}</b> ngày {fmt.full(live.ts)}</> : "Đang tải số liệu"}</span>
         <span className="demo">Bản demo, dữ liệu minh họa</span>
       </div>
       <main>{!meta || !live ? <p className="empty">Đang tải số liệu…</p>
