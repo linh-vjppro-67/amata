@@ -35,6 +35,15 @@ Muốn làm lại từ đầu, hoặc trước mỗi buổi demo: tắt máy ch�
 - File còn lỗi thì cả file không được ghi.
 - Quyền được kiểm tra ở máy chủ, không chỉ ẩn nút trên giao diện.
 
+## Đưa lên mạng (Render)
+Vercel không hợp vì máy chủ demo cần chạy liên tục và ghi file SQLite.
+
+1. Để repo GitHub ở chế độ **Private**. File `render.yaml` và `Dockerfile` phải nằm ngay ngoài cùng của repo.
+2. Trên render.com chọn **New > Blueprint**, chọn repo, nhập `ADMIN_PASSWORD` và `USER_PASSWORD` **mới**, rồi bấm Apply.
+3. Mở link có đuôi `.onrender.com` mà Render cấp.
+
+Gói miễn phí tự ngủ sau 15 phút không ai dùng và mất khoảng 1 phút để thức dậy. Khi ngủ, số đã nhập sẽ mất và demo trở về số liệu ban đầu. Mở link trước giờ demo vài phút.
+
 ## Sửa giao diện
 Cần Node 20.19 trở lên.
 
